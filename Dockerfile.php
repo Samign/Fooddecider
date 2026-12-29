@@ -1,4 +1,4 @@
-FROM php:8.2-fpm
+FROM php:8.6-fpm
 
 # Install dependencies needed for Postgres, GD, and Imagick
 RUN apt-get update && apt-get install -y \
